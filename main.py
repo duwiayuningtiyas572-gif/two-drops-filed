@@ -13,7 +13,6 @@ ENTRY = (
 def main() -> None:
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(output_dir, mode=0o755, exist_ok=True)
-    os.chmod(output_dir, 0o755)
 
     fd, tmp_path = tempfile.mkstemp(dir=output_dir, prefix=".entry-", suffix=".tmp")
     try:
